@@ -26,7 +26,7 @@ Next, scroll up to the **Token** section. Click **Reset Token**, confirm the pro
 ## 3. Installation Settings & Invite
 
 1. Click on **Installation** in the left sidebar.
-2. Under **Installation Contexts**, check the box for **Guild Install**.
+2. Under **Installation Contexts**, check only the box for **Guild Install**. If both are checked, uncheck **User Install**
 3. Under **Default Install Settings**, look at the **Scopes** section and verify **bot** is selected.
 4. Under **Permissions**, select the permissions you desire.
     * *Note: The easiest method is to select **Administrator**, but only do this if you fully trust the application.*
@@ -35,6 +35,10 @@ Next, scroll up to the **Token** section. Click **Reset Token**, confirm the pro
 <img width="1300" height="700" alt="Installpage" src="https://github.com/user-attachments/assets/21d15a10-5759-4964-90e4-3b29daed0e85" />
 
 **Invite the Bot:**
+> [!TIP]
+> For better privacy, create a dedicated Discord server for this plugin, as it will relay your visible in-game chat.
+
+
 Copy the **Discord Provided Link** (found on the Installation page), paste it into a new browser tab, and authorize the bot to join your server.
 
 ## 4. Add Custom Repository
