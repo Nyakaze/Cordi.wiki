@@ -58,7 +58,8 @@ Copy the **Discord Provided Link** (found on the Installation page), paste it in
 ## 6. Configuration
 
 1. In-game, type `/cordi` to open the plugin window.
-2. Paste the **Token** you copied in Step 2 into the **Discord Bot Token** field.
+2. Go to the Settings Tab
+3. Paste the **Token** you copied in Step 2 into the **Discord Bot Token** field.
 
 <img width="770" height="85" alt="Bot Token" src="https://github.com/user-attachments/assets/350cd4ea-b13a-493d-9f15-e92725b50084" />
 
